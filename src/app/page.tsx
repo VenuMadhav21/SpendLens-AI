@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <main className="shell">
       <section className="hero">
-        <p className="eyebrow">Free AI spend audit</p>
+        <p className="eyebrow">SpendLens AI</p>
         <h1>Find the AI tools quietly draining your runway.</h1>
         <p className="lede">
           Enter your team size, plans, seats, and monthly spend. Get a clear audit with
@@ -44,4 +44,3 @@ export default function Home() {
     </main>
   );
 }
-

@@ -1,6 +1,6 @@
-# AI Spend Audit
+# SpendLens AI
 
-AI Spend Audit is a free web app for startup founders and engineering managers who want a quick second opinion on their AI tool spend. Users enter their AI stack, seats, spend, team size, and use case, then receive an instant savings audit with shareable results and a Credex consultation path for high-savings cases.
+SpendLens AI is a free web app for startup founders and engineering managers who want a quick second opinion on their AI tool spend. Users enter their AI stack, seats, spend, team size, and use case, then receive an instant savings audit with shareable results and a Credex consultation path for high-savings cases.
 
 Live URL: _to be added after deployment_
 
@@ -23,4 +23,3 @@ npm test
 3. **Email after value:** The product will show savings first, then capture email, matching the required user flow and reducing form abandonment.
 4. **Public share pages with private fields stripped:** Shared audit URLs will show tools and savings while keeping email and company details out of public results.
 5. **Start narrow before bonuses:** The MVP has six required features, so PDF export and widgets stay out of scope until the core flow works end-to-end.
-
